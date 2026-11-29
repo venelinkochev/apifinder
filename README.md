@@ -249,6 +249,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 |-----|-------------|------|------|------|------|
 | [EmailVerify](https://emailverify.ai) | Email verification and validation | `apiKey` | Yes | Freemium | [Docs](https://emailverify.ai/docs) |
 | [Mailgun](https://www.mailgun.com) | Email sending, receiving, and tracking | `apiKey` | Yes | Freemium | [Docs](https://documentation.mailgun.com/) |
+| [Poptin REST API](https://www.poptin.com/poptin-api/) | Manage popups, forms, contacts, conversions, and email campaigns | `apiKey` | Unknown | Freemium | [Docs](https://developers.poptin.com/docs/getting-started) |
 | [Postmark](https://postmarkapp.com) | Transactional email delivery | `apiKey` | Yes | Freemium | [Docs](https://postmarkapp.com/developer) |
 | [Resend](https://resend.com) | Email API for developers | `apiKey` | Yes | Freemium | [Docs](https://resend.com/docs) |
 | [SendGrid](https://sendgrid.com) | Email delivery and marketing campaigns | `apiKey` | Yes | Freemium | [Docs](https://docs.sendgrid.com/) |
