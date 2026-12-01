@@ -296,6 +296,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [PokéAPI](https://pokeapi.co) | Pokémon data including species and moves | No | Yes | Free | [Docs](https://pokeapi.co/docs/v2) |
 | [RAWG](https://rawg.io) | Video games database with 500k+ games | `apiKey` | Yes | Freemium | [Docs](https://rawg.io/apidocs) |
 | [Steam](https://store.steampowered.com) | Steam games, players, and achievements | `apiKey` | Yes | Free | [Docs](https://steamcommunity.com/dev) |
+| [TypeMatchup](https://www.typematchup.org/) | Look up Pokémon types and calculate single- or dual-type damage multipliers | No | No | Free | [Docs](https://www.typematchup.org/openapi.json) |
 
 ### Geolocation
 
