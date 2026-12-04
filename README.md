@@ -214,6 +214,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [AbstractAPI](https://www.abstractapi.com) | Email, phone, VAT, and IP validation | `apiKey` | Yes | Freemium | [Docs](https://www.abstractapi.com/api) |
+| [Agent Desk](https://yellowstake.com/tools/agent-desk) | Check consent and contact rules for U.S. insurance leads using a free JSON API | No | Yes | Free | [Docs](https://yellowstake.com/tools/agent-desk#mcp) |
 | [Lob](https://www.lob.com) | Address verification and mail automation | `apiKey` | Yes | Freemium | [Docs](https://docs.lob.com/) |
 | [NumVerify](https://numverify.com) | Phone number validation and lookup | `apiKey` | Yes | Freemium | [Docs](https://numverify.com/documentation) |
 | [ZeroBounce](https://www.zerobounce.net) | Email validation and deliverability | `apiKey` | Yes | Freemium | [Docs](https://www.zerobounce.net/docs/) |
