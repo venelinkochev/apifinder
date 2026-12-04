@@ -227,6 +227,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [httpbin](https://httpbin.org) | HTTP request and response testing | No | Yes | Free | [Docs](https://httpbin.org/) |
 | [Replit](https://replit.com) | Collaborative code editor and hosting | `apiKey` | Yes | Freemium | [Docs](https://docs.replit.com/) |
 | [ScreenshotAPI](https://screenshotapi.to) | Capture website screenshots and PDFs from URLs or HTML | `apiKey` | Yes | Freemium | [Docs](https://screenshotapi.to/docs/api/screenshot) |
+| [GimmeProxy](https://gimmeproxy.com/) | Returns a recently checked public proxy with country and protocol filters | No | Yes | Freemium | [Docs](https://gimmeproxy.com/docs) |
 
 ### Documents and Files
 
