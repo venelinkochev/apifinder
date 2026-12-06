@@ -347,6 +347,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [G Maps Crawl Search API](https://gmapscrawl.com/google-maps-scraper-api) | Search public Google Maps business listings by keyword and location | `apiKey` | No | Freemium | [Docs](https://gmapscrawl.com/docs/introduction) |
 | [Google Maps](https://maps.google.com) | Maps, directions, and places | `apiKey` | Yes | Freemium | [Docs](https://developers.google.com/maps/documentation) |
 | [Mapbox](https://www.mapbox.com) | Custom maps, geocoding, and navigation | `apiKey` | Yes | Freemium | [Docs](https://docs.mapbox.com/api/) |
 | [OpenStreetMap](https://www.openstreetmap.org) | Free editable map of the world | No | Yes | Open Source | [Docs](https://wiki.openstreetmap.org/wiki/API) |
