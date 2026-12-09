@@ -204,6 +204,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [AllRatesToday](https://allratestoday.com) | Real-time and historical exchange rates for 160+ currencies and official central bank rates | `apiKey` | Yes | Freemium | [Docs](https://allratestoday.com/docs/) |
 | [ExchangeRate-API](https://www.exchangerate-api.com) | Free currency conversion rates | `apiKey` | Yes | Freemium | [Docs](https://www.exchangerate-api.com/docs) |
 | [Frankfurter](https://www.frankfurter.app) | Exchange rates from European Central Bank | No | Yes | Free | [Docs](https://www.frankfurter.app/docs/) |
 | [Fixer](https://fixer.io) | Foreign exchange rates and currency conversion | `apiKey` | Yes | Freemium | [Docs](https://fixer.io/documentation) |
