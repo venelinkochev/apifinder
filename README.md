@@ -425,6 +425,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Best Buy](https://www.bestbuy.com) | Product catalog and store information | `apiKey` | Yes | Free | [Docs](https://developer.bestbuy.com/) |
 | [eBay](https://www.ebay.com) | Auction listings and marketplace | `OAuth` | Yes | Free | [Docs](https://developer.ebay.com/docs) |
 | [Etsy](https://www.etsy.com) | Handmade and vintage marketplace | `OAuth` | Yes | Free | [Docs](https://developers.etsy.com/documentation/) |
+| [InStockFetch Target API](https://instockfetch.com/) | Target US inventory by ZIP code, product search, prices, reviews, and store information | `apiKey` | No | Paid | [Docs](https://instockfetch.com/docs) |
 | [Walmart](https://www.walmart.com) | Product catalog and affiliate data | `apiKey` | Yes | Free | [Docs](https://developer.walmart.com/) |
 
 ### SMS
