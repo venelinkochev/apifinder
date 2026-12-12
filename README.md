@@ -508,6 +508,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [BaroWatch](https://barowatch.com) | Live 96-hour barometric pressure-drop radar for migraine risk, air quality and fishing alerts | No | Yes | Free | [Docs](https://barowatch.com/docs) |
 | [Open-Meteo](https://open-meteo.com) | Free weather forecast API | No | Yes | Free | [Docs](https://open-meteo.com/en/docs) |
 | [OpenWeatherMap](https://openweathermap.org) | Weather data and forecasts | `apiKey` | Yes | Freemium | [Docs](https://openweathermap.org/api) |
 | [Visual Crossing](https://www.visualcrossing.com) | Historical and forecast weather | `apiKey` | Yes | Freemium | [Docs](https://www.visualcrossing.com/resources/documentation/) |
