@@ -404,6 +404,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [arXiv](https://arxiv.org) | Open access scientific papers | No | Yes | Free | [Docs](https://info.arxiv.org/help/api/index.html) |
+| [AuroraOval](https://auroraoval.com) | Live Northern Lights viewing scores pairing NOAA solar-wind Bz and Kp data with cloud cover | No | Yes | Free | [Docs](https://auroraoval.com/docs) |
 | [NASA](https://www.nasa.gov) | Space data, imagery, and missions | `apiKey` | Yes | Free | [Docs](https://api.nasa.gov/) |
 | [Open Notify](http://open-notify.org) | ISS location and astronauts in space | No | Yes | Free | [Docs](http://open-notify.org/Open-Notify-API/) |
 | [SpaceX](https://www.spacex.com) | SpaceX launches, rockets, and capsules | No | Yes | Free | [Docs](https://github.com/r-spacex/SpaceX-API) |
