@@ -216,6 +216,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [AbstractAPI](https://www.abstractapi.com) | Email, phone, VAT, and IP validation | `apiKey` | Yes | Freemium | [Docs](https://www.abstractapi.com/api) |
 | [Lob](https://www.lob.com) | Address verification and mail automation | `apiKey` | Yes | Freemium | [Docs](https://docs.lob.com/) |
 | [NumVerify](https://numverify.com) | Phone number validation and lookup | `apiKey` | Yes | Freemium | [Docs](https://numverify.com/documentation) |
+| [TrustComponent VAT Checker](https://www.trustcomponent.com/en/products/vat-checker) | Validate VAT IDs, run batch checks and retrieve registry results | `apiKey` | Unknown | Freemium | [Docs](https://docs.trustcomponent.com/api/tax-validation/) |
 | [ZeroBounce](https://www.zerobounce.net) | Email validation and deliverability | `apiKey` | Yes | Freemium | [Docs](https://www.zerobounce.net/docs/) |
 
 ### Developer Tools
