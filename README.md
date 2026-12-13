@@ -443,6 +443,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 |-----|-------------|------|------|------|------|
 | [LinkedIn](https://www.linkedin.com) | Professional networking and profiles | `OAuth` | Yes | Freemium | [Docs](https://learn.microsoft.com/en-us/linkedin/) |
 | [Mastodon](https://joinmastodon.org) | Decentralized social networking | `OAuth` | Yes | Open Source | [Docs](https://docs.joinmastodon.org/api/) |
+| [Pereval Dating API](https://pereval.dating/en/) | Exchange opt-in profiles, likes, matches, and messages across dating platforms | `apiKey` | Unknown | Free | [Docs](https://pereval.dating/en/docs/) |
 | [Reddit](https://www.reddit.com) | Social news and community discussions | `OAuth` | Yes | Free | [Docs](https://www.reddit.com/dev/api/) |
 | [Tumblr](https://www.tumblr.com) | Microblogging and social networking | `OAuth` | Yes | Free | [Docs](https://www.tumblr.com/docs/en/api/v2) |
 
