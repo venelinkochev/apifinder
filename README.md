@@ -432,11 +432,12 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Clickatell](https://www.clickatell.com) | SMS and chat messaging | `apiKey` | Yes | Paid | [Docs](https://docs.clickatell.com/) |
+| [EasySendSMS](https://www.easysendsms.com/) | Send and schedule SMS, validate phone numbers and run HLR lookups | `apiKey` | Unknown | Paid | [Docs](https://www.easysendsms.com/rest-api) |
 | [MessageBird](https://messagebird.com) | SMS, voice, and chat | `apiKey` | Yes | Freemium | [Docs](https://developers.messagebird.com/) |
 | [Plivo](https://www.plivo.com) | SMS and voice communications | `apiKey` | Yes | Paid | [Docs](https://www.plivo.com/docs/) |
 | [Twilio](https://www.twilio.com) | SMS, voice, and messaging platform | `apiKey` | Yes | Freemium | [Docs](https://www.twilio.com/docs/sms) |
 | [Vonage](https://www.vonage.com) | SMS, voice, and video communications | `apiKey` | Yes | Freemium | [Docs](https://developer.vonage.com/) |
-| [EasySendSMS](https://www.easysendsms.com/) | Send and schedule SMS, validate phone numbers and run HLR lookups | `apiKey` | Unknown | Paid | [Docs](https://www.easysendsms.com/rest-api) |
+
 
 ### Social Media
 
