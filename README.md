@@ -501,6 +501,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 |-----|-------------|------|------|------|------|
 | [Dailymotion](https://www.dailymotion.com) | Video hosting and streaming | `OAuth` | Yes | Free | [Docs](https://developers.dailymotion.com/) |
 | [Mux](https://mux.com) | Video streaming and analytics | `apiKey` | Yes | Freemium | [Docs](https://docs.mux.com/) |
+| [PeerTube Videos Search Scraper](https://rapidapi.com/benthepythondev0/api/peertube-videos-search-scraper) | Search PeerTube videos and export channels, views, engagement, dates and URLs | `apiKey` | Yes | Freemium | [Docs](https://apify.com/benthepythondev/peertube-videos-search-scraper-v2) |
 | [Vimeo](https://vimeo.com) | Video hosting and sharing | `OAuth` | Yes | Freemium | [Docs](https://developer.vimeo.com/api/guides/start) |
 | [YouTube](https://www.youtube.com) | Video search, playlists, and channels | `apiKey` | Yes | Free | [Docs](https://developers.google.com/youtube/v3) |
 
