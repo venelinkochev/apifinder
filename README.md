@@ -395,6 +395,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Airtable](https://www.airtable.com) | Spreadsheet-database hybrid platform | `apiKey` | Yes | Freemium | [Docs](https://airtable.com/developers/web/api/introduction) |
+| [Kloqk](https://kloqk.com) | Employee time clock, HR, scheduling and payroll-ready timesheet exports | `apiKey` | Unknown | Paid | [Docs](https://kloqk.com/developers/reference) |
 | [Notion](https://www.notion.so) | Workspace for notes, docs, and databases | `OAuth` | Yes | Freemium | [Docs](https://developers.notion.com/) |
 | [Todoist](https://todoist.com) | Task management and to-do lists | `OAuth` | Yes | Freemium | [Docs](https://developer.todoist.com/) |
 | [Trello](https://trello.com) | Project management with boards and cards | `OAuth` | Yes | Freemium | [Docs](https://developer.atlassian.com/cloud/trello/rest/) |
