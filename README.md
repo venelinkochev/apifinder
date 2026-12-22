@@ -255,6 +255,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Cloudbrowser](https://cloudbrowser.tv/) | Provision and manage isolated cloud Chrome browsers for browser automation. | `apiKey` | Unknown | Freemium | [Docs](https://cloudbrowser.tv/docs/api) |
 | [FutureInfra](https://futureinfra.ai/) | REST API for Korean cloud servers, container apps, DNS, and AI services | `apiKey` | Unknown | Paid | [Docs](https://futureinfra.ai/docs/) |
 | [GimmePage](https://gimmepage.com/) | Fetch public web pages as original content, rendered HTML or Markdown | `apiKey` | No | Paid | [Docs](https://gimmepage.com/docs/api) |
+| [GimmeProxy](https://gimmeproxy.com/) | Returns a recently checked public proxy with country and protocol filters | No | Yes | Freemium | [Docs](https://gimmeproxy.com/docs) |
 | [GitHub](https://github.com) | Repositories, issues, pull requests, and more | `OAuth` | Yes | Free | [Docs](https://docs.github.com/en/rest) |
 | [GitLab](https://gitlab.com) | Git repository management and CI/CD | `OAuth` | Yes | Freemium | [Docs](https://docs.gitlab.com/ee/api/) |
 | [httpbin](https://httpbin.org) | HTTP request and response testing | No | Yes | Free | [Docs](https://httpbin.org/) |
