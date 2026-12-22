@@ -168,6 +168,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [CoinGecko](https://www.coingecko.com) | Cryptocurrency prices, market data, and exchanges | No | Yes | Free | [Docs](https://www.coingecko.com/en/api/documentation) |
 | [CoinMarketCap](https://coinmarketcap.com) | Cryptocurrency market cap rankings and data | `apiKey` | Yes | Freemium | [Docs](https://coinmarketcap.com/api/documentation/v1/) |
 | [Etherscan](https://etherscan.io) | Ethereum blockchain explorer and analytics | `apiKey` | Yes | Freemium | [Docs](https://docs.etherscan.io/) |
+| [SentEdge](https://www.sentedge.com/api) | Cryptocurrency sentiment scores, historical activity metrics and bot-likelihood data | `apiKey` | Unknown | Freemium | [Docs](https://www.sentedge.com/documentation) |
 | [TronixRent Quotes](https://tronix.rent/) | Compare TRON Energy and Bandwidth rental quotes with estimated TRX burn for USDT transfers | No | No | Free | [Docs](https://tronix.rent/tron-energy-api) |
 | [链小知区块链 (Lianxiaozhi)](https://lianxiaozhi.com) | Chinese blockchain news, event timelines, knowledge guides and onchain tool tutorials | No | Yes | Free | [Docs](https://lianxiaozhi.com/agent) |
 
