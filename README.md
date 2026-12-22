@@ -525,6 +525,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Dailymotion](https://www.dailymotion.com) | Video hosting and streaming | `OAuth` | Yes | Free | [Docs](https://developers.dailymotion.com/) |
 | [Magic Hour](https://magichour.ai/api) | AI video and image generation, face swap, and lip sync | `apiKey` | Unknown | Freemium | [Docs](https://docs.magichour.ai/introduction) |
 | [Mux](https://mux.com) | Video streaming and analytics | `apiKey` | Yes | Freemium | [Docs](https://docs.mux.com/) |
+| [Reclip](https://www.reclip.io/api) | Video, audio and image processing via REST API and hosted MCP; public beta | `apiKey` | Unknown | Paid | [Docs](https://www.reclip.io/docs) |
 | [Vimeo](https://vimeo.com) | Video hosting and sharing | `OAuth` | Yes | Freemium | [Docs](https://developer.vimeo.com/api/guides/start) |
 | [YouTube](https://www.youtube.com) | Video search, playlists, and channels | `apiKey` | Yes | Free | [Docs](https://developers.google.com/youtube/v3) |
 | [YouTube Transcript Search API by Arcmira](https://arcmira.com) | YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers. | `apiKey` | Yes | Freemium | [Docs](https://arcmira.com/docs) |
