@@ -119,6 +119,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Cedric](https://meet-cedric.com) | Run a turn with your AI teammate, upload files, or use his MCP server | `apiKey` | No | Freemium | [Docs](https://meet-cedric.com/docs) |
+| [CloudGPU](https://cloudgpu.app/api) | OpenAI-compatible APIs for chat, image generation, speech, and transcription | `apiKey` | Unknown | Paid | [Docs](https://cloudgpu.app/api/docs) |
 | [Hugging Face](https://huggingface.co) | Access thousands of ML models for NLP, vision, and more | `apiKey` | Yes | Free | [Docs](https://huggingface.co/docs/api-inference) |
 | [OpenAI](https://openai.com) | GPT models, DALL-E, Whisper and more | `apiKey` | Yes | Paid | [Docs](https://platform.openai.com/docs/api-reference) |
 | [Orkas](https://orkas.ai/?source=dir_apifinder) | Hosted chat, web search, speech synthesis, image and video generation/editing | `apiKey` | Unknown | Paid | [Docs](https://orkas.ai/api-docs/) |
