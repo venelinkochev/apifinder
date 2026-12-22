@@ -246,6 +246,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [API.market](https://api.market) | API marketplace with per-API free tiers and paid plans, plus a hosted MCP gateway | `apiKey` | Unknown | Freemium | [Docs](https://docs.api.market) |
 | [Cloudbrowser](https://cloudbrowser.tv/) | Provision and manage isolated cloud Chrome browsers for browser automation. | `apiKey` | Unknown | Freemium | [Docs](https://cloudbrowser.tv/docs/api) |
 | [FutureInfra](https://futureinfra.ai/) | REST API for Korean cloud servers, container apps, DNS, and AI services | `apiKey` | Unknown | Paid | [Docs](https://futureinfra.ai/docs/) |
+| [GimmePage](https://gimmepage.com/) | Fetch public web pages as original content, rendered HTML or Markdown | `apiKey` | No | Paid | [Docs](https://gimmepage.com/docs/api) |
 | [GitHub](https://github.com) | Repositories, issues, pull requests, and more | `OAuth` | Yes | Free | [Docs](https://docs.github.com/en/rest) |
 | [GitLab](https://gitlab.com) | Git repository management and CI/CD | `OAuth` | Yes | Freemium | [Docs](https://docs.gitlab.com/ee/api/) |
 | [httpbin](https://httpbin.org) | HTTP request and response testing | No | Yes | Free | [Docs](https://httpbin.org/) |
