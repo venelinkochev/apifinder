@@ -346,6 +346,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [IP-API.io](https://ip-api.io) | IP geolocation with VPN/proxy/Tor detection and risk scoring | `apiKey` | Yes | Freemium | [Docs](https://ip-api.io/api-docs.html) |
 | [IPGeolocation.io](https://ipgeolocation.io) | IP geolocation, company information, ASN, security, abuse contacts, time zones and user-agent data. | `apiKey` | Yes | Freemium | [Docs](https://ipgeolocation.io/documentation.html) |
 | [ipinfo](https://ipinfo.io) | IP address data and geolocation | `apiKey` | Yes | Freemium | [Docs](https://ipinfo.io/developers) |
+| [IPWho.org](https://www.ipwho.org/) | IP geolocation API with ASN, timezone and currency data; every field on every plan | `apiKey` | Yes | Freemium | [Docs](https://www.ipwho.org/docs/gettingstarted/overview) |
 
 ### Government
 
