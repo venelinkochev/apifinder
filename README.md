@@ -179,6 +179,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Equibles](https://equibles.com) | MCP server and REST API: SEC filings, financials, earnings call transcripts, insider trades, 13F | `apiKey` | Yes | Freemium | [Docs](https://equibles.com/docs/api) |
 | [FinancialData.Net](https://financialdata.net/) | Real-time and historical stock data, financial statements, insider trades | `apiKey` | Yes | Freemium | [Docs](https://financialdata.net/documentation) |
 | [Finnhub](https://finnhub.io) | Real-time stock prices, company financials, and news | `apiKey` | Yes | Freemium | [Docs](https://finnhub.io/docs/api) |
+| [Metal Sentinel](https://metal-sentinel.com/) | Real-time and historical prices for gold, silver, platinum and 7 other metals | `apiKey` | Yes | Freemium | [Docs](https://metal-sentinel.com/endpoints) |
 | [SanctionsKit](https://www.sanctionskit.com/) | Sanctions screening, batch checks and evidence retrieval; free synthetic sandbox | `apiKey` | Unknown | Paid | [Docs](https://www.sanctionskit.com/docs/quickstart) |
 | [SiftingIO](https://sifting.io) | Market data and historical OHLCV for US stocks, forex and crypto | `apiKey` | Unknown | Freemium | [Docs](https://sifting.io/docs) |
 | [Signaliz](https://signaliz.com) | GTM enrichment, lead generation, email verification, and company signals | `apiKey` | Unknown | Freemium | [Docs](https://signaliz.docs.buildwithfern.com/signaliz-api-public-docs/introduction) |
