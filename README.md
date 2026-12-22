@@ -279,6 +279,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Nexscope](https://www.nexscope.ai/apis?co-from=APIapifinder) | Ecommerce product data, market research, and product video generation APIs | `apiKey` | Unknown | Paid | [Docs](https://www.nexscope.ai/api-docs?co-from=APIapifinder) |
 | [Pangolinfo Amazon Scraper](https://www.pangolinfo.com/amazon-scraper-api/) | Structured Amazon product, search, category and seller data | `apiKey` | Unknown | Paid | [Docs](https://docs.pangolinfo.com/en-api-reference/amazonApi/amazonScrapeAPI) |
 | [Shopify](https://www.shopify.com) | E-commerce platform for online stores | `OAuth` | Yes | Paid | [Docs](https://shopify.dev/api) |
+| [The Beauty API](https://thebeautyapi.com/) | Look up skincare and makeup products by name or barcode and retrieve ordered ingredient lists | `apiKey` | No | Paid | [Docs](https://thebeautyapi.com/docs) |
 | [WooCommerce](https://woocommerce.com) | WordPress e-commerce plugin | `apiKey` | Yes | Open Source | [Docs](https://woocommerce.github.io/woocommerce-rest-api-docs/) |
 
 ### Email
