@@ -185,6 +185,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Alpha Vantage](https://www.alphavantage.co) | Stock, forex, and cryptocurrency data | `apiKey` | Yes | Freemium | [Docs](https://www.alphavantage.co/documentation/) |
+| [Baltic Firms](https://www.balticfirms.eu) | Company registry data, finances and taxes for Lithuania, Latvia and Estonia | `apiKey` | No | Freemium | [Docs](https://www.balticfirms.eu/en/developers) |
 | [Bargo Congress Trades](https://www.bargo.ai/free-apis/congress) | Normalized U.S. Congress STOCK Act trades with member, ticker, and performance data | No | Yes | Free | [Docs](https://www.bargo.ai/free-apis/congress) |
 | [Equibles](https://equibles.com) | MCP server and REST API: SEC filings, financials, earnings call transcripts, insider trades, 13F | `apiKey` | Yes | Freemium | [Docs](https://equibles.com/docs/api) |
 | [FinancialData.Net](https://financialdata.net/) | Real-time and historical stock data, financial statements, insider trades | `apiKey` | Yes | Freemium | [Docs](https://financialdata.net/documentation) |
