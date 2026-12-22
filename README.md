@@ -258,6 +258,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [GitHub](https://github.com) | Repositories, issues, pull requests, and more | `OAuth` | Yes | Free | [Docs](https://docs.github.com/en/rest) |
 | [GitLab](https://gitlab.com) | Git repository management and CI/CD | `OAuth` | Yes | Freemium | [Docs](https://docs.gitlab.com/ee/api/) |
 | [httpbin](https://httpbin.org) | HTTP request and response testing | No | Yes | Free | [Docs](https://httpbin.org/) |
+| [llmsmap.me API](https://llmsmap.me/) | Search the international llms.txt website directory | No | Unknown | Free | [Docs](https://llmsmap.me/api-docs/) |
 | [Nizlo](https://nizlo.com) | Read RMM customers, sites, devices and alerts using scoped technician credentials | `apiKey` | Unknown | Paid | [Docs](https://nizlo.com/rmm-api) |
 | [PerfDelta](https://perfdelta.com) | Run PageSpeed scans and read Core Web Vitals, scores and history for any public website. | `apiKey` | No | Freemium | [Docs](https://perfdelta.com/api-docs) |
 | [Replit](https://replit.com) | Collaborative code editor and hosting | `apiKey` | Yes | Freemium | [Docs](https://docs.replit.com/) |
