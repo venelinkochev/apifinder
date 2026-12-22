@@ -486,6 +486,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [InStockFetch Target API](https://instockfetch.com/) | Target US inventory by ZIP code, product search, prices, reviews, and store information | `apiKey` | No | Paid | [Docs](https://instockfetch.com/docs) |
 | [SoldFetch](https://soldfetch.com) | eBay sold and active listings via REST and MCP; not affiliated with eBay | `apiKey` | Unknown | Freemium | [Docs](https://docs.soldfetch.com) |
 | [Walmart](https://www.walmart.com) | Product catalog and affiliate data | `apiKey` | Yes | Free | [Docs](https://developer.walmart.com/) |
+| [Within](https://shopwithin.co) | Find clothes, shoes and bags in stock at independent boutiques by designer, size or city | No | Yes | Free | [Docs](https://shopwithin.co/agents) |
 
 ### SMS
 
