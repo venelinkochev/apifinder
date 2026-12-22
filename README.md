@@ -129,6 +129,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [SciDraw AI](https://sci-draw.com) | Generate, edit, and convert publication-ready scientific figures | `apiKey` | No | Freemium | [Docs](https://sci-draw.com/docs/api) |
 | [Stability AI](https://stability.ai) | Stable Diffusion and other generative AI models | `apiKey` | Yes | Freemium | [Docs](https://platform.stability.ai/docs/api-reference) |
 | [Ukiyo](https://u-kiyo.ai) | Rent on-demand GPUs (RTX 4090, A100) by API; pay by account or USDC per purchase | `apiKey` | Yes | Paid | [Docs](https://docs.u-kiyo.ai/connect/api) |
+| [VezAPI](https://vezapi.com/) | Image, video and audio AI APIs with shared prepaid credits, task polling and callbacks | `apiKey` | Unknown | Paid | [Docs](https://vezapi.com/docs/) |
 
 ### Analytics
 
