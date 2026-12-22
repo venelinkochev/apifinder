@@ -176,6 +176,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 |-----|-------------|------|------|------|------|
 | [Alpha Vantage](https://www.alphavantage.co) | Stock, forex, and cryptocurrency data | `apiKey` | Yes | Freemium | [Docs](https://www.alphavantage.co/documentation/) |
 | [Bargo Congress Trades](https://www.bargo.ai/free-apis/congress) | Normalized U.S. Congress STOCK Act trades with member, ticker, and performance data | No | Yes | Free | [Docs](https://www.bargo.ai/free-apis/congress) |
+| [Equibles](https://equibles.com) | MCP server and REST API: SEC filings, financials, earnings call transcripts, insider trades, 13F | `apiKey` | Yes | Freemium | [Docs](https://equibles.com/docs/api) |
 | [FinancialData.Net](https://financialdata.net/) | Real-time and historical stock data, financial statements, insider trades | `apiKey` | Yes | Freemium | [Docs](https://financialdata.net/documentation) |
 | [Finnhub](https://finnhub.io) | Real-time stock prices, company financials, and news | `apiKey` | Yes | Freemium | [Docs](https://finnhub.io/docs/api) |
 | [SanctionsKit](https://www.sanctionskit.com/) | Sanctions screening, batch checks and evidence retrieval; free synthetic sandbox | `apiKey` | Unknown | Paid | [Docs](https://www.sanctionskit.com/docs/quickstart) |
