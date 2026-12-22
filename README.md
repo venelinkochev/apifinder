@@ -300,6 +300,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Postmark](https://postmarkapp.com) | Transactional email delivery | `apiKey` | Yes | Freemium | [Docs](https://postmarkapp.com/developer) |
 | [Resend](https://resend.com) | Email API for developers | `apiKey` | Yes | Freemium | [Docs](https://resend.com/docs) |
 | [SendGrid](https://sendgrid.com) | Email delivery and marketing campaigns | `apiKey` | Yes | Freemium | [Docs](https://docs.sendgrid.com/) |
+| [SmartyTap](https://chargezen.com/developers/email-api) | Unlimited-contact transactional & marketing email, SMS, forms, and hosted MCP | `apiKey` | No | Paid | [Docs](https://chargezen.com/docs/smartytap/api/overview) |
 
 ### Entertainment
 
