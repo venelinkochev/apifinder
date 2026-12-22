@@ -258,6 +258,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [GitHub](https://github.com) | Repositories, issues, pull requests, and more | `OAuth` | Yes | Free | [Docs](https://docs.github.com/en/rest) |
 | [GitLab](https://gitlab.com) | Git repository management and CI/CD | `OAuth` | Yes | Freemium | [Docs](https://docs.gitlab.com/ee/api/) |
 | [httpbin](https://httpbin.org) | HTTP request and response testing | No | Yes | Free | [Docs](https://httpbin.org/) |
+| [Karma.Domains](https://karma.domains/en/expired-domains-api/) | Expired domains, SEO metrics, backlinks and content-history data | `apiKey` | Unknown | Paid | [Docs](https://karma.domains/openapi.json) |
 | [llmsmap.me API](https://llmsmap.me/) | Search the international llms.txt website directory | No | Unknown | Free | [Docs](https://llmsmap.me/api-docs/) |
 | [Nizlo](https://nizlo.com) | Read RMM customers, sites, devices and alerts using scoped technician credentials | `apiKey` | Unknown | Paid | [Docs](https://nizlo.com/rmm-api) |
 | [PerfDelta](https://perfdelta.com) | Run PageSpeed scans and read Core Web Vitals, scores and history for any public website. | `apiKey` | No | Freemium | [Docs](https://perfdelta.com/api-docs) |
