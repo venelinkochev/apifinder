@@ -277,6 +277,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [BounceNot](https://bouncenot.com/) | Single and batch email verification with disposable and catch-all signals | `apiKey` | No | Freemium | [Docs](https://bouncenot.com/email-validation-api) |
 | [EmailVerify](https://emailverify.ai) | Email verification and validation | `apiKey` | Yes | Freemium | [Docs](https://emailverify.ai/docs) |
 | [FairValid](https://fairvalid.com) | Email verification and FairMatch verified work-email discovery | `apiKey` | No | Freemium | [Docs](https://fairvalid.com/en/help/api) |
 | [Mailgun](https://www.mailgun.com) | Email sending, receiving, and tracking | `apiKey` | Yes | Freemium | [Docs](https://documentation.mailgun.com/) |
