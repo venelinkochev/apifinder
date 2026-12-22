@@ -235,6 +235,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [AdsCrawl](https://www.adscrawl.net) | Managed cloud browser and web data extraction API for developers and AI agents | `apiKey` | Unknown | Freemium | [Docs](https://docs.adscrawl.net/) |
 | [API.market](https://api.market) | API marketplace with per-API free tiers and paid plans, plus a hosted MCP gateway | `apiKey` | Unknown | Freemium | [Docs](https://docs.api.market) |
 | [FutureInfra](https://futureinfra.ai/) | REST API for Korean cloud servers, container apps, DNS, and AI services | `apiKey` | Unknown | Paid | [Docs](https://futureinfra.ai/docs/) |
 | [GitHub](https://github.com) | Repositories, issues, pull requests, and more | `OAuth` | Yes | Free | [Docs](https://docs.github.com/en/rest) |
