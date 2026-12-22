@@ -509,6 +509,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [ParlayAPI](https://parlay-api.com) | Sports odds for personal/internal research; free tier of 1,000 credits/month | `apiKey` | Unknown | Freemium | [Docs](https://parlay-api.com/docs) |
 | [TheSportsDB](https://www.thesportsdb.com) | Sports data, teams, and events | `apiKey` | Yes | Freemium | [Docs](https://www.thesportsdb.com/api.php) |
 | [iSports API](https://www.isportsapi.com) | Football and basketball sports data | `apiKey` | Yes | Freemium | [Docs](https://www.isportsapi.com/en/docs.html) |
+| [NFLMeta](https://nflmeta.org) | NFL game scores, play-by-play, player statistics, rosters and injury reports | `apiKey` | No | Freemium | [Docs](https://nflmeta.org/api-docs) |
 | [Odds API](https://odds-api.net/) | Pre-match sports and racing odds, WebSocket streams, historical data, and results | `apiKey` | No | Paid | [Docs](https://odds-api.net/docs) |
 
 ### Testing
