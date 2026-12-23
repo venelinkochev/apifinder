@@ -510,6 +510,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 |-----|-------------|------|------|------|------|
 | [B2B Influencers](https://b2binfluencer.marketing/) | Find LinkedIn, YouTube and X creators by topic and compare their sponsor mentions | No | Yes | Free | [Docs](https://b2binfluencer.marketing/for-agents/) |
 | [LinkedIn](https://www.linkedin.com) | Professional networking and profiles | `OAuth` | Yes | Freemium | [Docs](https://learn.microsoft.com/en-us/linkedin/) |
+| [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) | Search LinkedIn and Meta ads by advertiser, keyword or format | No | Yes | Free | [Docs](https://library.maestrogtm.com/agent-guide.md) |
 | [Mastodon](https://joinmastodon.org) | Decentralized social networking | `OAuth` | Yes | Open Source | [Docs](https://docs.joinmastodon.org/api/) |
 | [Reddit](https://www.reddit.com) | Social news and community discussions | `OAuth` | Yes | Free | [Docs](https://www.reddit.com/dev/api/) |
 | [Sorsa API](https://api.sorsa.io/) | Read public X profiles, timelines, Lists and posts by ID | `apiKey` | Yes | Paid | [Docs](https://docs.sorsa.io/Welcome-to-Sorsa-API) |
