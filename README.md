@@ -511,6 +511,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [B2B Influencers](https://b2binfluencer.marketing/) | Find LinkedIn, YouTube and X creators by topic and compare their sponsor mentions | No | Yes | Free | [Docs](https://b2binfluencer.marketing/for-agents/) |
 | [LinkedIn](https://www.linkedin.com) | Professional networking and profiles | `OAuth` | Yes | Freemium | [Docs](https://learn.microsoft.com/en-us/linkedin/) |
 | [Mastodon](https://joinmastodon.org) | Decentralized social networking | `OAuth` | Yes | Open Source | [Docs](https://docs.joinmastodon.org/api/) |
+| [Moot](https://moot.fyi/) | Read public community posts and replies as JSON with cursor-based pagination | No | No | Free | [Docs](https://moot.fyi/api) |
 | [Reddit](https://www.reddit.com) | Social news and community discussions | `OAuth` | Yes | Free | [Docs](https://www.reddit.com/dev/api/) |
 | [Sorsa API](https://api.sorsa.io/) | Read public X profiles, timelines, Lists and posts by ID | `apiKey` | Yes | Paid | [Docs](https://docs.sorsa.io/Welcome-to-Sorsa-API) |
 | [Tumblr](https://www.tumblr.com) | Microblogging and social networking | `OAuth` | Yes | Free | [Docs](https://www.tumblr.com/docs/en/api/v2) |
