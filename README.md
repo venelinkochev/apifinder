@@ -193,6 +193,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [FinancialData.Net](https://financialdata.net/) | Real-time and historical stock data, financial statements, insider trades | `apiKey` | Yes | Freemium | [Docs](https://financialdata.net/documentation) |
 | [Finnhub](https://finnhub.io) | Real-time stock prices, company financials, and news | `apiKey` | Yes | Freemium | [Docs](https://finnhub.io/docs/api) |
 | [Metal Sentinel](https://metal-sentinel.com/) | Real-time and historical prices for gold, silver, platinum and 7 other metals | `apiKey` | Yes | Freemium | [Docs](https://metal-sentinel.com/endpoints) |
+| [Plainprobe Company Enrichment](https://apify.com/plainprobe/company-enrichment-by-domain) | Company profile, public contacts, email provider and tech stack from a website domain | `apiKey` | Yes | Freemium | [Docs](https://apify.com/plainprobe/company-enrichment-by-domain/api) |
 | [Portiqa](https://portiqa.ai/portfolio-scoring-api) | Stock portfolio scores, position weights, sector concentration and data coverage | `apiKey` | Unknown | Freemium | [Docs](https://portiqa.ai/docs/api-reference.html) |
 | [SanctionsKit](https://www.sanctionskit.com/) | Sanctions screening, batch checks and evidence retrieval; free synthetic sandbox | `apiKey` | Unknown | Paid | [Docs](https://www.sanctionskit.com/docs/quickstart) |
 | [SiftingIO](https://sifting.io) | Market data and historical OHLCV for US stocks, forex and crypto | `apiKey` | Unknown | Freemium | [Docs](https://sifting.io/docs) |
