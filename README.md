@@ -323,6 +323,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Eventbrite](https://www.eventbrite.com) | Event management and ticketing | `OAuth` | Yes | Freemium | [Docs](https://www.eventbrite.com/platform/api) |
+| [Momentra](https://momentra.org/products/local-events-api) | Free keyless hyperlocal event and venue search; normalized calendar records | No | Yes | Freemium | [Docs](https://docs.momentra.org/local-events-api/overview) |
 | [Predicthq](https://www.predicthq.com) | Event data and demand intelligence | `apiKey` | Yes | Freemium | [Docs](https://docs.predicthq.com/) |
 | [Ticketmaster](https://www.ticketmaster.com) | Event discovery and ticket sales | `apiKey` | Yes | Free | [Docs](https://developer.ticketmaster.com/products-and-docs/apis/getting-started/) |
 
