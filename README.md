@@ -141,6 +141,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Plausible](https://plausible.io) | Privacy-friendly website analytics | `apiKey` | Yes | Open Source | [Docs](https://plausible.io/docs/stats-api) |
 | [PostHog](https://posthog.com) | Product analytics, feature flags, and session replay | `apiKey` | Yes | Open Source | [Docs](https://posthog.com/docs/api) |
 | [Umami](https://umami.is) | Simple, fast, privacy-focused analytics | `apiKey` | Yes | Open Source | [Docs](https://umami.is/docs/api) |
+| [Vaneform](https://vaneform.com/) | Compare estimated monthly website visits by domain, with 100 free credits per month | `apiKey` | Yes | Freemium | [Docs](https://vaneform.com/docs/api) |
 
 ### Animals
 
