@@ -273,6 +273,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [ConvertHub](https://converthub.com/api) | Convert documents, images, ebooks, presentations, and more — all in one API. Fast, secure, and easy to integrate. | `apiKey` | No | Paid | [Docs](https://converthub.com/api/docs) |
+| [NeuLume OCR](https://ocr.neulume.ai/en/developers/) | OCR API for burned-in video subtitles (SRT/WebVTT) and batch image OCR up to 1,000 files | `apiKey` | Unknown | Freemium | [Docs](https://ocr.neulume.ai/en/docs/) |
 
 ### E-commerce
 
