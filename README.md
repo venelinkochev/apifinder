@@ -127,6 +127,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Pangolinfo AI Overview SERP](https://www.pangolinfo.com/ai-overview-serp-api/) | Structured Google search results and AI Overviews for research and agents | `apiKey` | Unknown | Paid | [Docs](https://docs.pangolinfo.com/en-index) |
 | [PatentFig AI](https://patentfig.ai) | Generate, vectorize, enhance, and convert patent figures | `apiKey` | No | Freemium | [Docs](https://patentfig.ai/docs/api) |
 | [Replicate](https://replicate.com) | Run open-source ML models in the cloud | `apiKey` | Yes | Freemium | [Docs](https://replicate.com/docs) |
+| [Routara](https://routara.ai) | List models and route OpenAI-compatible chat requests with optional fallbacks | `apiKey` | No | Paid | [Docs](https://routara.ai/guides/openai-python) |
 | [SciDraw AI](https://sci-draw.com) | Generate, edit, and convert publication-ready scientific figures | `apiKey` | No | Freemium | [Docs](https://sci-draw.com/docs/api) |
 | [Stability AI](https://stability.ai) | Stable Diffusion and other generative AI models | `apiKey` | Yes | Freemium | [Docs](https://platform.stability.ai/docs/api-reference) |
 | [Supercedric](https://supercedric.com) | Run live voice demos of your product: add knowledge, read sessions and usage, or use the MCP server | `apiKey` | No | Freemium | [Docs](https://supercedric.com/docs/api) |
