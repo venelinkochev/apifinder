@@ -532,6 +532,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [iSports API](https://www.isportsapi.com) | Football and basketball sports data | `apiKey` | Yes | Freemium | [Docs](https://www.isportsapi.com/en/docs.html) |
 | [NFLMeta](https://nflmeta.org) | NFL game scores, play-by-play, player statistics, rosters and injury reports | `apiKey` | No | Freemium | [Docs](https://nflmeta.org/api-docs) |
 | [Odds API](https://odds-api.net/) | Pre-match sports and racing odds, WebSocket streams, historical data, and results | `apiKey` | No | Paid | [Docs](https://odds-api.net/docs) |
+| [OddsSocket](https://oddssocket.com/) | Sports odds WebSocket streaming API for 765 bookmakers in 54 countries, plus REST and MCP | `apiKey` | Yes | Freemium | [Docs](https://oddssocket.com/docs/) |
 
 ### Testing
 
