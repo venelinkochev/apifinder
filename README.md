@@ -199,6 +199,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Signaliz](https://signaliz.com) | GTM enrichment, lead generation, email verification, and company signals | `apiKey` | Unknown | Freemium | [Docs](https://signaliz.docs.buildwithfern.com/signaliz-api-public-docs/introduction) |
 | [Sirenic](https://api.sirenic.eu/en) | French and European company registers: filed accounts, KYB, sanctions, VAT and IBAN checks | `apiKey` | Yes | Freemium | [Docs](https://api.sirenic.eu/en/api) |
 | [StartupSeeker](https://startup-seeker.com/connect) | Search startups, investors, funding rounds and acquisitions | `apiKey` | No | Free | [Docs](https://startup-seeker.com/api-docs/all) |
+| [Trifecta Signals](https://trifectasignals.com/api) | Free JSON feeds: market sentiment, oscillator, and US consumer health statistics | No | Yes | Free | [Docs](https://docs.trifectasignals.com/api/mcp) |
 
 ### Calendar
 
