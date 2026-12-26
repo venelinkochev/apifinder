@@ -122,6 +122,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [CloudGPU](https://cloudgpu.app/api) | OpenAI-compatible APIs for chat, image generation, speech, and transcription | `apiKey` | Unknown | Paid | [Docs](https://cloudgpu.app/api/docs) |
 | [Hugging Face](https://huggingface.co) | Access thousands of ML models for NLP, vision, and more | `apiKey` | Yes | Free | [Docs](https://huggingface.co/docs/api-inference) |
 | [LLM Price Watch](https://llmpricewatch.com) | Live LLM API pricing across providers, cost calculator and model recommendations | No | Yes | Free | [Docs](https://llmpricewatch.com/api) |
+| [MartLLM](https://martllm.com/?ref=agent:apifinder) | One API key for video, picture, music, speech and chat models, paid per request | `apiKey` | Yes | Paid | [Docs](https://martllm.com/docs) |
 | [OpenAI](https://openai.com) | GPT models, DALL-E, Whisper and more | `apiKey` | Yes | Paid | [Docs](https://platform.openai.com/docs/api-reference) |
 | [Orkas](https://orkas.ai/?source=dir_apifinder) | Hosted chat, web search, speech synthesis, image and video generation/editing | `apiKey` | Unknown | Paid | [Docs](https://orkas.ai/api-docs/) |
 | [Pangolinfo AI Overview SERP](https://www.pangolinfo.com/ai-overview-serp-api/) | Structured Google search results and AI Overviews for research and agents | `apiKey` | Unknown | Paid | [Docs](https://docs.pangolinfo.com/en-index) |
