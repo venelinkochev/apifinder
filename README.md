@@ -528,6 +528,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [ESPN](https://www.espn.com) | Sports scores and news | No | Yes | Free | [Docs](https://gist.github.com/akeaswaran/b48b02f1c94f873c6655e7129910fc3b) |
 | [Football-Data.org](https://www.football-data.org) | Football competitions and matches | `apiKey` | Yes | Freemium | [Docs](https://www.football-data.org/documentation/quickstart) |
 | [ParlayAPI](https://parlay-api.com) | Sports odds for personal/internal research; free tier of 1,000 credits/month | `apiKey` | Unknown | Freemium | [Docs](https://parlay-api.com/docs) |
+| [PinnFeed](https://pinnfeed.io) | Pinnacle-only odds API: real-time REST, prematch + live WebSocket, no-vig fair odds | `apiKey` | Yes | Freemium | [Docs](https://pinnfeed.io/docs) |
 | [TheSportsDB](https://www.thesportsdb.com) | Sports data, teams, and events | `apiKey` | Yes | Freemium | [Docs](https://www.thesportsdb.com/api.php) |
 | [iSports API](https://www.isportsapi.com) | Football and basketball sports data | `apiKey` | Yes | Freemium | [Docs](https://www.isportsapi.com/en/docs.html) |
 | [NFLMeta](https://nflmeta.org) | NFL game scores, play-by-play, player statistics, rosters and injury reports | `apiKey` | No | Freemium | [Docs](https://nflmeta.org/api-docs) |
