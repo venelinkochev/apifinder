@@ -265,6 +265,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Nizlo](https://nizlo.com) | Read RMM customers, sites, devices and alerts using scoped technician credentials | `apiKey` | Unknown | Paid | [Docs](https://nizlo.com/rmm-api) |
 | [PerfDelta](https://perfdelta.com) | Run PageSpeed scans and read Core Web Vitals, scores and history for any public website. | `apiKey` | No | Freemium | [Docs](https://perfdelta.com/api-docs) |
 | [Replit](https://replit.com) | Collaborative code editor and hosting | `apiKey` | Yes | Freemium | [Docs](https://docs.replit.com/) |
+| [SafeCLI](https://safecli.org/) | Check public DNS, HTTPS and published sign-in routes for a hostname you manage | `No` | No | Freemium | [Docs](https://safecli.org/docs/api-reference) |
 | [ScreenshotAPI](https://screenshotapi.to) | Capture website screenshots and PDFs from URLs or HTML | `apiKey` | Yes | Freemium | [Docs](https://screenshotapi.to/docs/api/screenshot) |
 | [Tech Detect](https://tech-detect.com) | Website technology detection | `apiKey` | Yes | Freemium | [Docs](https://tech-detect.com/api-docs) |
 
