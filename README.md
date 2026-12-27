@@ -124,6 +124,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [LLM Price Watch](https://llmpricewatch.com) | Live LLM API pricing across providers, cost calculator and model recommendations | No | Yes | Free | [Docs](https://llmpricewatch.com/api) |
 | [OpenAI](https://openai.com) | GPT models, DALL-E, Whisper and more | `apiKey` | Yes | Paid | [Docs](https://platform.openai.com/docs/api-reference) |
 | [Orkas](https://orkas.ai/?source=dir_apifinder) | Hosted chat, web search, speech synthesis, image and video generation/editing | `apiKey` | Unknown | Paid | [Docs](https://orkas.ai/api-docs/) |
+| [Outrun](https://outrun.to/) | Prepaid gateway API for text, image, video and speech models from multiple providers | `apiKey` | Unknown | Paid | [Docs](https://outrun.to/docs/api) |
 | [Pangolinfo AI Overview SERP](https://www.pangolinfo.com/ai-overview-serp-api/) | Structured Google search results and AI Overviews for research and agents | `apiKey` | Unknown | Paid | [Docs](https://docs.pangolinfo.com/en-index) |
 | [PatentFig AI](https://patentfig.ai) | Generate, vectorize, enhance, and convert patent figures | `apiKey` | No | Freemium | [Docs](https://patentfig.ai/docs/api) |
 | [Replicate](https://replicate.com) | Run open-source ML models in the cloud | `apiKey` | Yes | Freemium | [Docs](https://replicate.com/docs) |
