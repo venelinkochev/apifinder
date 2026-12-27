@@ -120,6 +120,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 |-----|-------------|------|------|------|------|
 | [Cedric](https://meet-cedric.com) | Run a turn with your AI teammate, upload files, or use his MCP server | `apiKey` | No | Freemium | [Docs](https://meet-cedric.com/docs) |
 | [CloudGPU](https://cloudgpu.app/api) | OpenAI-compatible APIs for chat, image generation, speech, and transcription | `apiKey` | Unknown | Paid | [Docs](https://cloudgpu.app/api/docs) |
+| [EggAPI](https://eggapi.ai/) | REST API for asynchronous image and video generation | `apiKey` | No | Paid | [Docs](https://eggapi.ai/docs/api-reference) |
 | [Hugging Face](https://huggingface.co) | Access thousands of ML models for NLP, vision, and more | `apiKey` | Yes | Free | [Docs](https://huggingface.co/docs/api-inference) |
 | [LLM Price Watch](https://llmpricewatch.com) | Live LLM API pricing across providers, cost calculator and model recommendations | No | Yes | Free | [Docs](https://llmpricewatch.com/api) |
 | [OpenAI](https://openai.com) | GPT models, DALL-E, Whisper and more | `apiKey` | Yes | Paid | [Docs](https://platform.openai.com/docs/api-reference) |
