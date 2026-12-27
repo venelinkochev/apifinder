@@ -190,6 +190,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Baltic Firms](https://www.balticfirms.eu) | Company registry data, finances and taxes for Lithuania, Latvia and Estonia | `apiKey` | No | Freemium | [Docs](https://www.balticfirms.eu/en/developers) |
 | [Bargo Congress Trades](https://www.bargo.ai/free-apis/congress) | Normalized U.S. Congress STOCK Act trades with member, ticker, and performance data | No | Yes | Free | [Docs](https://www.bargo.ai/free-apis/congress) |
 | [Equibles](https://equibles.com) | MCP server and REST API: SEC filings, financials, earnings call transcripts, insider trades, 13F | `apiKey` | Yes | Freemium | [Docs](https://equibles.com/docs/api) |
+| [Feel.cash](https://feel.cash/agents) | Tokenized stock quotes by issuer, chain and order size, with liquidity and issuer terms | `No` | Yes | Free | [Docs](https://docs.feel.cash/developers-and-integrators/tokenized-stocks-api) |
 | [FinancialData.Net](https://financialdata.net/) | Real-time and historical stock data, financial statements, insider trades | `apiKey` | Yes | Freemium | [Docs](https://financialdata.net/documentation) |
 | [Finnhub](https://finnhub.io) | Real-time stock prices, company financials, and news | `apiKey` | Yes | Freemium | [Docs](https://finnhub.io/docs/api) |
 | [Metal Sentinel](https://metal-sentinel.com/) | Real-time and historical prices for gold, silver, platinum and 7 other metals | `apiKey` | Yes | Freemium | [Docs](https://metal-sentinel.com/endpoints) |
