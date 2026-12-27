@@ -192,6 +192,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Equibles](https://equibles.com) | MCP server and REST API: SEC filings, financials, earnings call transcripts, insider trades, 13F | `apiKey` | Yes | Freemium | [Docs](https://equibles.com/docs/api) |
 | [FinancialData.Net](https://financialdata.net/) | Real-time and historical stock data, financial statements, insider trades | `apiKey` | Yes | Freemium | [Docs](https://financialdata.net/documentation) |
 | [Finnhub](https://finnhub.io) | Real-time stock prices, company financials, and news | `apiKey` | Yes | Freemium | [Docs](https://finnhub.io/docs/api) |
+| [GEX Levels](https://gex-levels.com/api) | Options-derived NQ and ES levels with timestamps and availability status | `apiKey` | Unknown | Paid | [Docs](https://gex-levels.com/api/docs) |
 | [Metal Sentinel](https://metal-sentinel.com/) | Real-time and historical prices for gold, silver, platinum and 7 other metals | `apiKey` | Yes | Freemium | [Docs](https://metal-sentinel.com/endpoints) |
 | [Portiqa](https://portiqa.ai/portfolio-scoring-api) | Stock portfolio scores, position weights, sector concentration and data coverage | `apiKey` | Unknown | Freemium | [Docs](https://portiqa.ai/docs/api-reference.html) |
 | [SanctionsKit](https://www.sanctionskit.com/) | Sanctions screening, batch checks and evidence retrieval; free synthetic sandbox | `apiKey` | Unknown | Paid | [Docs](https://www.sanctionskit.com/docs/quickstart) |
