@@ -432,6 +432,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [Baywick](https://www.baywick.co.uk/) | Sold house prices and area data by postcode district in England and Wales, paid per call by x402 | No | Yes | Paid | [Docs](https://www.baywick.co.uk/openapi.json) |
 | [Election.org Public Data API](https://election.org/api/v1) | Source-linked U.S. election records and public civic data | No | Yes | Freemium | [Docs](https://election.org/data/api) |
 | [EnrichAnything](https://www.enrichanything.com) | Published market scans and report summaries as structured JSON | No | Yes | Free | [Docs](https://www.enrichanything.com/api/) |
 | [Fonsora Data Catalog](https://fonsora.net/) | Search statistical datasets, inspect source metadata and retrieve open rows | No | Unknown | Free | [Docs](https://fonsora.net/agents/) |
