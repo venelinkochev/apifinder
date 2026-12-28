@@ -432,6 +432,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [cv.cm](https://cv.cm/en/) | 350+ datasets and 120+ rankings as JSON, each with its source and licence | No | Yes | Free | [Docs](https://cv.cm/en/api/) |
 | [Election.org Public Data API](https://election.org/api/v1) | Source-linked U.S. election records and public civic data | No | Yes | Freemium | [Docs](https://election.org/data/api) |
 | [EnrichAnything](https://www.enrichanything.com) | Published market scans and report summaries as structured JSON | No | Yes | Free | [Docs](https://www.enrichanything.com/api/) |
 | [Fonsora Data Catalog](https://fonsora.net/) | Search statistical datasets, inspect source metadata and retrieve open rows | No | Unknown | Free | [Docs](https://fonsora.net/agents/) |
