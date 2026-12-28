@@ -252,6 +252,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [AdsCrawl](https://www.adscrawl.net) | Managed cloud browser and web data extraction API for developers and AI agents | `apiKey` | Unknown | Freemium | [Docs](https://docs.adscrawl.net/) |
+| [Agent Parts](https://agentparts.dev/) | Find AI developer tools by interface and retrieve setup details and vendor documentation links | No | Yes | Free | [Docs](https://agentparts.dev/data/) |
 | [API.market](https://api.market) | API marketplace with per-API free tiers and paid plans, plus a hosted MCP gateway | `apiKey` | Unknown | Freemium | [Docs](https://docs.api.market) |
 | [Cloudbrowser](https://cloudbrowser.tv/) | Provision and manage isolated cloud Chrome browsers for browser automation. | `apiKey` | Unknown | Freemium | [Docs](https://cloudbrowser.tv/docs/api) |
 | [FutureInfra](https://futureinfra.ai/) | REST API for Korean cloud servers, container apps, DNS, and AI services | `apiKey` | Unknown | Paid | [Docs](https://futureinfra.ai/docs/) |
