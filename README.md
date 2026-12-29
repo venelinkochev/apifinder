@@ -509,6 +509,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [B2B Influencers](https://b2binfluencer.marketing/) | Find LinkedIn, YouTube and X creators by topic and compare their sponsor mentions | No | Yes | Free | [Docs](https://b2binfluencer.marketing/for-agents/) |
+| [Instagram Scraper](https://rapidapi.com/benthepythondev0/api/instagram-scraper-api-profiles-posts-reels-comments) | Public Instagram profiles, posts, reels and comments as JSON, up to 20 per request | `apiKey` | Yes | Freemium | [Docs](https://rapidapi.com/benthepythondev0/api/instagram-scraper-api-profiles-posts-reels-comments) |
 | [LinkedIn](https://www.linkedin.com) | Professional networking and profiles | `OAuth` | Yes | Freemium | [Docs](https://learn.microsoft.com/en-us/linkedin/) |
 | [Mastodon](https://joinmastodon.org) | Decentralized social networking | `OAuth` | Yes | Open Source | [Docs](https://docs.joinmastodon.org/api/) |
 | [Reddit](https://www.reddit.com) | Social news and community discussions | `OAuth` | Yes | Free | [Docs](https://www.reddit.com/dev/api/) |
