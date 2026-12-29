@@ -563,6 +563,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [OpenSky Network](https://opensky-network.org) | Live air traffic data | No | Yes | Free | [Docs](https://openskynetwork.github.io/opensky-api/) |
 | [TransitLand](https://www.transit.land) | Public transit data worldwide | `apiKey` | Yes | Free | [Docs](https://www.transit.land/documentation) |
 | [Uber](https://www.uber.com) | Ride requests and price estimates | `OAuth` | Yes | Freemium | [Docs](https://developer.uber.com/docs) |
+| [WhatFliesWhere](https://whatflieswhere.com/api) | Airline routes and flight schedules with flight numbers, days, times, aircraft and season dates | `apiKey` | Yes | Freemium | [Docs](https://whatflieswhere.com/api/docs) |
 
 ### URL Shorteners
 
