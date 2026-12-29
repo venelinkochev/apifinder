@@ -259,6 +259,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [GimmeProxy](https://gimmeproxy.com/) | Returns a recently checked public proxy with country and protocol filters | No | Yes | Freemium | [Docs](https://gimmeproxy.com/docs) |
 | [GitHub](https://github.com) | Repositories, issues, pull requests, and more | `OAuth` | Yes | Free | [Docs](https://docs.github.com/en/rest) |
 | [GitLab](https://gitlab.com) | Git repository management and CI/CD | `OAuth` | Yes | Freemium | [Docs](https://docs.gitlab.com/ee/api/) |
+| [HProxy Free Proxy List](https://hproxy.com/docs/free-proxy-list) | Working free HTTP, HTTPS and SOCKS proxies as txt, JSON or CSV, filterable by country and protocol | No | Yes | Free | [Docs](https://hproxy.com/docs/free-proxy-list) |
 | [httpbin](https://httpbin.org) | HTTP request and response testing | No | Yes | Free | [Docs](https://httpbin.org/) |
 | [Karma.Domains](https://karma.domains/en/expired-domains-api/) | Expired domains, SEO metrics, backlinks and content-history data | `apiKey` | Unknown | Paid | [Docs](https://karma.domains/openapi.json) |
 | [llmsmap.me API](https://llmsmap.me/) | Search the international llms.txt website directory | No | Unknown | Free | [Docs](https://llmsmap.me/api-docs/) |
