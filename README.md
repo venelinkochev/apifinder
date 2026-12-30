@@ -340,6 +340,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Chess.com](https://www.chess.com) | Chess games, puzzles, and player stats | No | Yes | Free | [Docs](https://www.chess.com/news/view/published-data-api) |
+| [cs2.sh](https://cs2.sh/) | cs2.sh is a price API for the Counter-Strike 2 skin market. | `apiKey` | No | Paid | [Docs](https://cs2.sh/docs/introduction) |
 | [IGDB](https://www.igdb.com) | Video game database with metadata | `apiKey` | Yes | Free | [Docs](https://api-docs.igdb.com/) |
 | [PokéAPI](https://pokeapi.co) | Pokémon data including species and moves | No | Yes | Free | [Docs](https://pokeapi.co/docs/v2) |
 | [RAWG](https://rawg.io) | Video games database with 500k+ games | `apiKey` | Yes | Freemium | [Docs](https://rawg.io/apidocs) |
