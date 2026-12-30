@@ -485,6 +485,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
 | [Best Buy](https://www.bestbuy.com) | Product catalog and store information | `apiKey` | Yes | Free | [Docs](https://developer.bestbuy.com/) |
+| [CatCasa](https://catcasa.io/ai?lang=en) | Compare rental listings in Europe and Japan by price, dates and estimated commute | `apiKey` | No | Free | [Docs](https://catcasa.io/api/agent/v1?lang=en) |
 | [eBay](https://www.ebay.com) | Auction listings and marketplace | `OAuth` | Yes | Free | [Docs](https://developer.ebay.com/docs) |
 | [Etsy](https://www.etsy.com) | Handmade and vintage marketplace | `OAuth` | Yes | Free | [Docs](https://developers.etsy.com/documentation/) |
 | [InStockFetch Target API](https://instockfetch.com/) | Target US inventory by ZIP code, product search, prices, reviews, and store information | `apiKey` | No | Paid | [Docs](https://instockfetch.com/docs) |
