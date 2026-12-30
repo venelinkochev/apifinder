@@ -508,6 +508,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [ApiPass Twitter Simple Search](https://apipass.dev/model/twitter-api-simple/twitter_simple_search) | Search public Twitter content by keyword, hashtag, or cashtag | `Bearer Token` | Unknown | Paid | [Docs](https://apipass.dev/model/twitter-api-simple/twitter_simple_search/api) |
 | [B2B Influencers](https://b2binfluencer.marketing/) | Find LinkedIn, YouTube and X creators by topic and compare their sponsor mentions | No | Yes | Free | [Docs](https://b2binfluencer.marketing/for-agents/) |
 | [LinkedIn](https://www.linkedin.com) | Professional networking and profiles | `OAuth` | Yes | Freemium | [Docs](https://learn.microsoft.com/en-us/linkedin/) |
 | [Mastodon](https://joinmastodon.org) | Decentralized social networking | `OAuth` | Yes | Open Source | [Docs](https://docs.joinmastodon.org/api/) |
