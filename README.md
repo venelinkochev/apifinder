@@ -186,6 +186,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 
 | API | Description | Auth | CORS | Type | Docs |
 |-----|-------------|------|------|------|------|
+| [aikstockdata](https://aikstockdata.com) | Korean stock prior-day settled closes (KOSPI, KOSDAQ, KONEX) and DART filings with receipt times | No | Yes | Free | [Docs](https://aikstockdata.com/en/api) |
 | [Alpha Vantage](https://www.alphavantage.co) | Stock, forex, and cryptocurrency data | `apiKey` | Yes | Freemium | [Docs](https://www.alphavantage.co/documentation/) |
 | [Baltic Firms](https://www.balticfirms.eu) | Company registry data, finances and taxes for Lithuania, Latvia and Estonia | `apiKey` | No | Freemium | [Docs](https://www.balticfirms.eu/en/developers) |
 | [Bargo Congress Trades](https://www.bargo.ai/free-apis/congress) | Normalized U.S. Congress STOCK Act trades with member, ticker, and performance data | No | Yes | Free | [Docs](https://www.bargo.ai/free-apis/congress) |
