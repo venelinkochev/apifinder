@@ -552,6 +552,7 @@ We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) 
 | [Google Cloud NLP](https://cloud.google.com/natural-language) | Sentiment, entity, and syntax analysis | `apiKey` | Yes | Freemium | [Docs](https://cloud.google.com/natural-language/docs) |
 | [LanguageTool](https://languagetool.org) | Grammar and spell checking | `apiKey` | Yes | Open Source | [Docs](https://languagetool.org/http-api/) |
 | [LibreTranslate](https://libretranslate.com) | Open source machine translation | `apiKey` | Yes | Open Source | [Docs](https://libretranslate.com/docs/) |
+| [Veyra by RubricLock](https://rubriclock.com/developers) | Classifies English text as human-written, AI-assisted or AI-generated | `apiKey` | Unknown | Free | [Docs](https://rubriclock.com/developers/docs/quickstart) |
 
 ### Transportation
 
